@@ -1,0 +1,11 @@
+{
+  "platform": "macos",
+  "baseInstall": "export PATH=\"/opt/homebrew/bin:/usr/local/bin:$PATH\" && if ! node -e 'process.exit(Number(process.versions.node.split(\".\")[0]) >= 22 ? 0 : 1)' 2>/dev/null; then brew install node@22; fi",
+  "install": "export PATH=\"/opt/homebrew/opt/node@22/bin:/opt/homebrew/bin:/usr/local/bin:$PATH\" && node -v && node --check ./bin/openrelay-mcp-bridge.mjs && npm pack --dry-run",
+  "terminals": [
+    {
+      "name": "mcp-bridge-smoke",
+      "command": "export PATH=\"/opt/homebrew/opt/node@22/bin:/opt/homebrew/bin:/usr/local/bin:$PATH\" && node --check ./bin/openrelay-mcp-bridge.mjs && echo 'openrelay-mcp-bridge ready'"
+    }
+  ]
+}
