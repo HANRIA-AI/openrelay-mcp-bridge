@@ -1,6 +1,6 @@
 {
   "name": "@hanria/openrelay-mcp-bridge",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Local stdio MCP bridge for JSON checks, skill screening and SHA-256 hash-bound ROI receipts.",
   "license": "Apache-2.0",
   "type": "module",
@@ -11,20 +11,30 @@
   "mcpName": "ai.hanria/openrelay-verify",
   "keywords": [
     "mcp",
+    "mcp-server",
+    "model-context-protocol",
     "openrelay",
+    "hanria",
     "stdio",
-    "json",
-    "sha256"
+    "json-validation",
+    "sha256",
+    "agent-security",
+    "prompt-injection",
+    "supply-chain",
+    "zero-dependency"
   ],
   "engines": {
     "node": ">=22.0.0"
   },
   "files": [
+    "README.md",
+    "LICENSE",
     "bin/openrelay-mcp-bridge.mjs",
     "server.json"
   ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/HANRIA-AI/openrelay-mcp-bridge.git"
-  }
+  },
+  "author": "HANRIA Maintainers <ops@hanria.ai>"
 }
